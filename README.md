@@ -17,6 +17,8 @@ Building data-driven products — from root-causing a funnel drop to shipping th
 
 Filter checkout conversions, retail sales, simulated UPI fraud, job listings and sample orders directly in your browser.
 
+[**Try SkillMatch AI ↗**](https://akhil-joshi-analytics-lab.swiftblock4.chatgpt.site/skillmatch/) — Compare a résumé with a job description locally in your browser.
+
 # 🚀 About Me
 
 🎓 B.Tech CSE (AI & ML) @ VIT Bhopal
