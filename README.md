@@ -12,6 +12,11 @@ Building data-driven products — from root-causing a funnel drop to shipping th
 
 ---
 
+
+[**Explore my live analytics dashboards ↗**](https://akhil-joshi-analytics-lab.swiftblock4.chatgpt.site/)
+
+Filter checkout conversions, retail sales, simulated UPI fraud, job listings and sample orders directly in your browser.
+
 # 🚀 About Me
 
 🎓 B.Tech CSE (AI & ML) @ VIT Bhopal
