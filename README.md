@@ -13,11 +13,13 @@ Building data-driven products — from root-causing a funnel drop to shipping th
 ---
 
 
+[**Browse all project demos ↗**](https://akhil-joshi-analytics-lab.swiftblock4.chatgpt.site/projects/) · [**InsightAI CSV workspace ↗**](https://insight-ai-topaz.vercel.app/)
+
 [**Explore my live analytics dashboards ↗**](https://akhil-joshi-analytics-lab.swiftblock4.chatgpt.site/)
 
 Filter checkout conversions, retail sales, simulated UPI fraud, job listings and sample orders directly in your browser.
 
-[**Try SkillMatch AI ↗**](https://akhil-joshi-analytics-lab.swiftblock4.chatgpt.site/skillmatch/) — Compare a résumé with a job description locally in your browser.
+[**Try SkillMatch AI ↗**](https://skillmatch-ai-pi.vercel.app/) — Compare a résumé with a job description locally in your browser.
 
 # 🚀 About Me
 
